@@ -1,0 +1,102 @@
+# Vivaenf Ginecologia — Website Institucional e Educativo
+
+Site institucional completo, responsivo, acolhedor e fundamentado em evidências científicas desenvolvido para o projeto acadêmico de Enfermagem **Vivaenf Ginecologia**, com foco na saúde da mulher, prevenção e cuidado humanizado.
+
+> **Slogan:** *Seu corpo. Sua escolha. Seu cuidado.*
+
+---
+
+## 🎨 Identidade Visual e Paleta de Cores
+
+O projeto segue rigorosamente a identidade visual e o logotipo oficial da Vivaenf:
+
+| Cor | Hex | Aplicação no Projeto |
+| :--- | :--- | :--- |
+| **Verde-escuro** | `#174C3C` | Títulos, textos de destaque, botões primários e rodapé |
+| **Rosa queimado** | `#C8797D` | Botões secundários, ícones, links, badges e detalhes de destaque |
+| **Rosa-claro** | `#F0C2C0` | Fundos suaves, formas decorativas e realces |
+| **Creme** | `#FAF6F0` | Fundo predominante e acolhedor das páginas |
+| **Branco** | `#FFFFFF` | Superfície dos cards, formulário e áreas de leitura |
+| **Cinza-esverdeado** | `#64756D` | Textos complementares e de apoio |
+
+---
+
+## 👩‍⚕️ Equipe Acadêmica de Enfermagem
+
+Integrantes do projeto apresentadas com fotografia e nomes reais:
+- **Enfermeira Jamily**
+- **Enfermeira Júlia**
+- **Enfermeira Letícia**
+- **Enfermeira Gabriely**
+
+---
+
+## 📁 Estrutura de Arquivos
+
+```
+Vivaenf_ginecologia/
+├── index.html                  # Estrutura semântica principal e SEO
+├── README.md                   # Documentação do projeto
+├── assets/
+│   ├── css/
+│   │   └── styles.css          # Design System completo e responsivo (Vanilla CSS)
+│   ├── js/
+│   │   └── main.js             # Lógica de navegação, busca, filtros e modais
+│   └── images/
+│       ├── logo-icon.png       # Símbolo botânico e feminino com fundo transparente
+│       ├── logo-full.jpg       # Logotipo completo com slogan oficial
+│       ├── team-vivaenf.jpg    # Fotografia autêntica da equipe reunida de jaleco
+│       ├── hero-photo.jpg      # Fotografia de destaque do banner
+│       ├── consultation-photo.jpg # Imagem representativa de acolhimento clínico
+│       └── wellness-photo.jpg  # Imagem de bem-estar e autocuidado
+```
+
+---
+
+## 🚀 Como Executar Localmente
+
+### Opção 1: Abrir diretamente no navegador
+Basta dar um duplo clique no arquivo [`index.html`](file:///c:/Vivaenf_ginecologia/index.html).
+
+### Opção 2: Servidor Local (Python)
+No terminal PowerShell ou Prompt de Comando dentro da pasta do projeto:
+```bash
+python -m http.server 8080
+```
+Em seguida, acesse no navegador: `http://localhost:8080`
+
+### Opção 3: Extensão Live Server (VS Code / IDE)
+Clique com o botão direito em `index.html` e selecione **Open with Live Server**.
+
+---
+
+## ✏️ Como Personalizar Textos, Artigos e Informações
+
+### 1. Adicionar ou Editar Artigos do Blog
+Abra o arquivo [`assets/js/main.js`](file:///c:/Vivaenf_ginecologia/assets/js/main.js) e localize o array `ARTICLES_DATA`. Cada artigo contém:
+- `id`: identificador único para URL amigável (`#artigo-seu-tema`);
+- `title`: título do artigo;
+- `category`: nome da categoria exibido no badge;
+- `categorySlug`: slug para filtro (`ginecologia`, `prevencao`, `ciclo`, `saude-intima`, `enfermagem`, `autocuidado`);
+- `readTime`: estimativa de leitura (ex: `5 min de leitura`);
+- `summary`: resumo curto exibido no card;
+- `content`: conteúdo formatado em HTML com títulos (`<h3>`), listas (`<ul>`) e parágrafos (`<p>`);
+- `references`: lista de fontes oficiais (ex: Ministério da Saúde, INCA, FEBRASGO, COFEN).
+
+### 2. Conectar o Formulário de Contato a um Serviço Real
+No arquivo [`index.html`](file:///c:/Vivaenf_ginecologia/index.html), localize `<form id="contactForm">`. Para enviar e-mails reais diretamente sem precisar de servidor próprio, você pode integrar serviços gratuitos como:
+- [Formspree](https://formspree.io)
+- [EmailJS](https://www.emailjs.com)
+- [Web3Forms](https://web3forms.com)
+
+Exemplo com Formspree:
+```html
+<form id="contactForm" action="https://formspree.io/f/SEU_CODIGO" method="POST">
+```
+
+---
+
+## 🌐 Links e Redes Oficiais
+
+- **Instagram Oficial:** [@vivaenf_ginecologia](https://www.instagram.com/vivaenf_ginecologia/)
+- **Natureza do Projeto:** Iniciativa acadêmica de extensão e educação em saúde da mulher.
