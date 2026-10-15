@@ -377,6 +377,18 @@ p.lead {
   text-decoration: none;
 }
 
+.brand-logo-full {
+  height: 52px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  transition: transform var(--transition-fast);
+}
+
+.brand-link:hover .brand-logo-full {
+  transform: scale(1.02);
+}
+
 .brand-logo-img {
   height: 52px;
   width: auto;
@@ -509,6 +521,22 @@ p.lead {
   transform: translateY(0);
   opacity: 1;
   visibility: visible;
+}
+
+.mobile-drawer-brand {
+  margin-bottom: 24px;
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(23, 76, 60, 0.08);
+}
+
+.mobile-drawer-logo {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
 }
 
 .mobile-nav-links {
@@ -2450,6 +2478,13 @@ p.lead {
   
   .menu-toggle {
     display: flex;
+  }
+
+  .brand-logo-img {
+    height: 44px;
+  }
+  .brand-name {
+    font-size: 1.25rem;
   }
   
   .hero-grid {
