@@ -658,6 +658,12 @@ function initContactForm() {
       return;
     }
 
+    // Registra data e horário oficial do Brasil (Brasília)
+    const horarioInput = document.getElementById('contactHorarioEnvio');
+    if (horarioInput) {
+      horarioInput.value = new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }) + ' (Horário de Brasília)';
+    }
+
     // Se estiver aberto como arquivo local (file://), navegadores bloqueiam requisições assíncronas (fetch).
     // Permitimos o envio nativo do formulário HTML, que funciona 100% de qualquer máquina sem bloqueio!
     if (window.location.protocol === 'file:') {
