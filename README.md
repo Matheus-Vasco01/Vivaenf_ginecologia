@@ -45,6 +45,7 @@ Vivaenf_ginecologia/
 │   └── images/
 │       ├── logo-icon.png       # Símbolo botânico e feminino com fundo transparente
 │       ├── logo-full.jpg       # Logotipo completo com slogan oficial
+│       ├── clinic-facade.jpg   # Fachada e estrutura física da Vivaenf Ginecologia
 │       ├── team-vivaenf.jpg    # Fotografia autêntica da equipe reunida de jaleco
 │       ├── hero-photo.jpg      # Fotografia de destaque do banner
 │       ├── consultation-photo.jpg # Imagem representativa de acolhimento clínico
