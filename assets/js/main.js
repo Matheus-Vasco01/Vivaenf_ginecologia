@@ -84,7 +84,7 @@ const ARTICLES_DATA = [
     category: 'Ciclo Menstrual',
     categorySlug: 'ciclo',
     readTime: '7 min de leitura',
-    image: 'assets/images/hero-photo.jpg',
+    image: 'assets/images/article-ciclo.jpg',
     summary: 'A menstruação é apenas uma das fases do ciclo. Conheça as etapas folicular, ovulatória e lútea e compreenda as oscilações naturais de humor, energia e disposição.',
     content: `
       <p class="lead">Conhecer o próprio ciclo menstrual é uma ferramenta potente de autonomia corporal, autoconhecimento e monitoramento da saúde reprodutiva e endócrina.</p>
@@ -114,7 +114,7 @@ const ARTICLES_DATA = [
     category: 'Saúde Íntima',
     categorySlug: 'saude-intima',
     readTime: '5 min de leitura',
-    image: 'assets/images/wellness-photo.jpg',
+    image: 'assets/images/article-intima.jpg',
     summary: 'Duchas vaginais, sabonetes perfumados e desodorantes íntimos: saiba o que realmente protege e o que prejudica a microbiota vaginal protetora.',
     content: `
       <p class="lead">Cercada de tabus e desinformação comercial, a região íntima feminina possui mecanismos biológicos sofisticados de proteção que precisam ser compreendidos e respeitados.</p>
@@ -143,7 +143,7 @@ const ARTICLES_DATA = [
     category: 'Enfermagem e Cuidado',
     categorySlug: 'enfermagem',
     readTime: '6 min de leitura',
-    image: 'assets/images/consultation-photo.jpg',
+    image: 'assets/images/article-enfermagem.jpg',
     summary: 'Descubra a relevância da consulta de Enfermagem no SUS e no setor privado: escuta atenta, educação em saúde, prevenção qualificada e cuidado integral.',
     content: `
       <p class="lead">A Enfermagem é a espinha dorsal do cuidado humanizado na saúde feminina, atuando na linha de frente da prevenção, do diálogo empático e da promoção do bem-estar biopsicossocial.</p>
@@ -174,7 +174,7 @@ const ARTICLES_DATA = [
     category: 'Autocuidado e Diálogo',
     categorySlug: 'autocuidado',
     readTime: '5 min de leitura',
-    image: 'assets/images/hero-photo.jpg',
+    image: 'assets/images/article-dialogo.jpg',
     summary: 'Superar o medo e a vergonha de falar sobre menstruação, sexualidade e corpo é o primeiro passo para uma relação saudável com a própria vida.',
     content: `
       <p class="lead">Historicamente, o corpo feminino e seus processos naturais foram tratados como motivo de silêncio e constrangimento. Romper essas barreiras é um imperativo de saúde pública.</p>

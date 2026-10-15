@@ -1702,6 +1702,132 @@ p.lead {
 }
 
 /* --------------------------------------------------------------------------
+   Location Section ("Já sabe onde nos encontrar?")
+   -------------------------------------------------------------------------- */
+.location-section {
+  background: radial-gradient(circle at 10% 20%, rgba(200, 121, 125, 0.12) 0%, transparent 60%),
+              radial-gradient(circle at 90% 80%, rgba(23, 76, 60, 0.08) 0%, transparent 60%),
+              var(--color-cream);
+  padding: 92px 0;
+  position: relative;
+  border-top: 1px solid rgba(23, 76, 60, 0.06);
+}
+
+.location-wrapper {
+  max-width: 1040px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.location-pin-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-rose-burned);
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(200, 121, 125, 0.35);
+  margin-bottom: 20px;
+  animation: pulse-pin 2.5s infinite;
+}
+
+@keyframes pulse-pin {
+  0% { transform: scale(1); box-shadow: 0 10px 25px rgba(200, 121, 125, 0.35); }
+  50% { transform: scale(1.08); box-shadow: 0 14px 32px rgba(200, 121, 125, 0.5); }
+  100% { transform: scale(1); box-shadow: 0 10px 25px rgba(200, 121, 125, 0.35); }
+}
+
+.location-pin-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.location-tag {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-rose-burned);
+  margin-bottom: 8px;
+}
+
+.location-title {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--color-green-dark);
+  margin-bottom: 24px;
+}
+
+.location-address-box {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(23, 76, 60, 0.08);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  text-align: left;
+}
+
+.location-address-info h4 {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-green-dark);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.location-address-info p {
+  font-size: 1.05rem;
+  color: var(--color-gray-sage);
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.location-address-info .cep-tag {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-rose-burned);
+  background-color: var(--color-rose-subtle);
+  padding: 3px 12px;
+  border-radius: var(--radius-full);
+  margin-top: 6px;
+}
+
+.map-embed-wrapper {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 4px solid var(--color-white);
+}
+
+.map-embed-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.location-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
    Contact Page/Section
    -------------------------------------------------------------------------- */
 .contact-section {
@@ -2384,6 +2510,19 @@ p.lead {
   
   .article-modal-body {
     padding: 30px 24px;
+  }
+  
+  .location-address-box {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .location-address-info h4 {
+    justify-content: center;
+  }
+  
+  .map-embed-wrapper {
+    height: 320px;
   }
 }
 
