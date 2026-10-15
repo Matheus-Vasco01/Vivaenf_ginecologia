@@ -83,20 +83,16 @@ Abra o arquivo [`assets/js/main.js`](file:///c:/Vivaenf_ginecologia/assets/js/ma
 - `content`: conteúdo formatado em HTML com títulos (`<h3>`), listas (`<ul>`) e parágrafos (`<p>`);
 - `references`: lista de fontes oficiais (ex: Ministério da Saúde, INCA, FEBRASGO, COFEN).
 
-### 2. Conectar o Formulário de Contato a um Serviço Real
-No arquivo [`index.html`](file:///c:/Vivaenf_ginecologia/index.html), localize `<form id="contactForm">`. Para enviar e-mails reais diretamente sem precisar de servidor próprio, você pode integrar serviços gratuitos como:
-- [Formspree](https://formspree.io)
-- [EmailJS](https://www.emailjs.com)
-- [Web3Forms](https://web3forms.com)
+### 2. Formulário de Contato Integrado
+O formulário de contato está integrado e ativo via **Formspree** (`https://formspree.io/f/mnpjlpyo`), encaminhando mensagens diretamente para a caixa de entrada oficial: **vivaenfginecologia@gmail.com**.
 
-Exemplo com Formspree:
-```html
-<form id="contactForm" action="https://formspree.io/f/SEU_CODIGO" method="POST">
-```
+O envio ocorre de forma assíncrona (AJAX / Fetch API) sem recarregar a página, com validação de campos e notificações em tempo real.
 
 ---
 
-## 🌐 Links e Redes Oficiais
+## 🌐 Informações e Redes Oficiais
 
+- **Local de Referência / Endereço:** Laboratório Especiazi — Av. Tupãssi, 5571 - Centro, Assis Chateaubriand - PR, 85935-000
+- **E-mail Oficial:** [vivaenfginecologia@gmail.com](mailto:vivaenfginecologia@gmail.com)
 - **Instagram Oficial:** [@vivaenf_ginecologia](https://www.instagram.com/vivaenf_ginecologia/)
 - **Natureza do Projeto:** Iniciativa acadêmica de extensão e educação em saúde da mulher.

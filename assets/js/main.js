@@ -620,8 +620,6 @@ function initContactForm() {
   if (!form) return;
 
   form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
     let isValid = true;
 
     // Fields
@@ -655,26 +653,67 @@ function initContactForm() {
       clearFieldError(messageInput);
     }
 
-    if (!isValid) return;
+    if (!isValid) {
+      e.preventDefault();
+      return;
+    }
 
-    // Simulation of client-side receipt with proper disclaimer
+    // Se estiver aberto como arquivo local (file://), navegadores bloqueiam requisições assíncronas (fetch).
+    // Permitimos o envio nativo do formulário HTML, que funciona 100% de qualquer máquina sem bloqueio!
+    if (window.location.protocol === 'file:') {
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.innerHTML = `<span>Enviando para Formspree...</span>`;
+      }
+      // Não chama e.preventDefault(), permitindo o envio nativo do HTML para o Formspree
+      return true;
+    }
+
+    // Quando estiver hospedado em servidor (HTTP/HTTPS na Vercel ou localhost), faz o envio em segundo plano
+    e.preventDefault();
+
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalText = submitBtn.innerHTML;
     submitBtn.disabled = true;
     submitBtn.innerHTML = `<span>Enviando mensagem...</span>`;
 
-    setTimeout(() => {
+    const formData = new FormData(form);
+
+    fetch(form.action || 'https://formspree.io/f/mnpjlpyo', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    })
+    .then(async (response) => {
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalText;
-      form.reset();
 
-      if (successBanner) {
-        successBanner.classList.add('visible');
-        setTimeout(() => successBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+      if (response.ok) {
+        form.reset();
+
+        if (successBanner) {
+          successBanner.classList.add('visible');
+          setTimeout(() => successBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+        }
+
+        showToast('Mensagem enviada com sucesso para a equipe Vivaenf!');
+      } else {
+        const data = await response.json().catch(() => ({}));
+        let errorMsg = 'Não foi possível enviar sua mensagem no momento.';
+        if (data && data.errors && data.errors.length > 0) {
+          errorMsg = data.errors.map(err => err.message).join(', ');
+        }
+        showToast(errorMsg);
       }
-
-      showToast('Mensagem enviada com sucesso! A equipe Vivaenf agradece seu contato.');
-    }, 1200);
+    })
+    .catch((error) => {
+      console.error('Erro ao enviar formulário:', error);
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalText;
+      showToast('Ocorreu uma falha de conexão. Tente novamente em instantes.');
+    });
   });
 
   function showFieldError(input, message) {
