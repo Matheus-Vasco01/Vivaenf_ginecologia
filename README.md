@@ -1,8 +1,20 @@
 # Vivaenf Ginecologia — Website Institucional e Educativo
 
+> 🔗 **Acesse online:** [vivaenfginecologia.vercel.app](https://vivaenfginecologia.vercel.app/)
+
 Site institucional completo, responsivo, acolhedor e fundamentado em evidências científicas desenvolvido para o projeto acadêmico de Enfermagem **Vivaenf Ginecologia**, com foco na saúde da mulher, prevenção e cuidado humanizado.
 
 > **Slogan:** *Seu corpo. Sua escolha. Seu cuidado.*
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5** semântico, acessível e otimizado para SEO (Open Graph)
+- **CSS3** (Vanilla CSS com Design System próprio e responsividade mobile-first)
+- **JavaScript (ES6+)** puro para busca, filtros por categoria, modais interativos de artigos e envio assíncrono
+- **Formspree** para encaminhamento do formulário de contato
+- **Vercel** para hospedagem e deploy contínuo
 
 ---
 
@@ -35,21 +47,29 @@ Integrantes do projeto apresentadas com fotografia e nomes reais:
 
 ```
 Vivaenf_ginecologia/
-├── index.html                  # Estrutura semântica principal e SEO
-├── README.md                   # Documentação do projeto
-├── assets/
-│   ├── css/
-│   │   └── styles.css          # Design System completo e responsivo (Vanilla CSS)
-│   ├── js/
-│   │   └── main.js             # Lógica de navegação, busca, filtros e modais
-│   └── images/
-│       ├── logo-icon.png       # Símbolo botânico e feminino com fundo transparente
-│       ├── logo-full.jpg       # Logotipo completo com slogan oficial
-│       ├── clinic-facade.jpg   # Fachada e estrutura física da Vivaenf Ginecologia
-│       ├── team-vivaenf.jpg    # Fotografia autêntica da equipe reunida de jaleco
-│       ├── hero-photo.jpg      # Fotografia de destaque do banner
-│       ├── consultation-photo.jpg # Imagem representativa de acolhimento clínico
-│       └── wellness-photo.jpg  # Imagem de bem-estar e autocuidado
+├── index.html                           # Estrutura semântica principal e SEO
+├── README.md                            # Documentação do projeto
+├── LICENSE                              # Licença do código-fonte (MIT)
+├── .gitignore                           # Arquivos ignorados pelo Git (.vercel)
+└── assets/
+    ├── css/
+    │   └── styles.css                   # Design System completo e responsivo (Vanilla CSS)
+    ├── js/
+    │   └── main.js                      # Lógica de navegação, busca, filtros, modais e formulário
+    └── images/
+        ├── logo-icon.png                # Símbolo botânico e feminino com fundo transparente
+        ├── logo-full.jpg                # Logotipo completo com slogan oficial
+        ├── logo-full.png                # Logotipo completo em PNG
+        ├── logo-full-transparent.png    # Logotipo completo com fundo transparente
+        ├── clinic-facade.jpg            # Fachada e estrutura física da Vivaenf Ginecologia
+        ├── team-vivaenf.jpg             # Fotografia da equipe reunida de jaleco
+        ├── hero-photo.jpg               # Fotografia de destaque do banner
+        ├── consultation-photo.jpg       # Imagem representativa de acolhimento clínico
+        ├── wellness-photo.jpg           # Imagem de bem-estar e autocuidado
+        ├── article-ciclo.jpg            # Ilustração/capa de artigo sobre ciclo menstrual
+        ├── article-dialogo.jpg          # Ilustração/capa de artigo sobre diálogo e acolhimento
+        ├── article-enfermagem.jpg       # Ilustração/capa de artigo sobre enfermagem ginecológica
+        └── article-intima.jpg           # Ilustração/capa de artigo sobre saúde íntima
 ```
 
 ---
@@ -57,7 +77,7 @@ Vivaenf_ginecologia/
 ## 🚀 Como Executar Localmente
 
 ### Opção 1: Abrir diretamente no navegador
-Basta dar um duplo clique no arquivo [`index.html`](file:///c:/Vivaenf_ginecologia/index.html).
+Basta dar um duplo clique no arquivo [`index.html`](./index.html).
 
 ### Opção 2: Servidor Local (Python)
 No terminal PowerShell ou Prompt de Comando dentro da pasta do projeto:
@@ -74,7 +94,7 @@ Clique com o botão direito em `index.html` e selecione **Open with Live Server*
 ## ✏️ Como Personalizar Textos, Artigos e Informações
 
 ### 1. Adicionar ou Editar Artigos do Blog
-Abra o arquivo [`assets/js/main.js`](file:///c:/Vivaenf_ginecologia/assets/js/main.js) e localize o array `ARTICLES_DATA`. Cada artigo contém:
+Abra o arquivo [`assets/js/main.js`](./assets/js/main.js) e localize o array `ARTICLES_DATA`. Cada artigo contém:
 - `id`: identificador único para URL amigável (`#artigo-seu-tema`);
 - `title`: título do artigo;
 - `category`: nome da categoria exibido no badge;
@@ -97,3 +117,10 @@ O envio ocorre de forma assíncrona (AJAX / Fetch API) sem recarregar a página,
 - **E-mail Oficial:** [vivaenfginecologia@gmail.com](mailto:vivaenfginecologia@gmail.com)
 - **Instagram Oficial:** [@vivaenf_ginecologia](https://www.instagram.com/vivaenf_ginecologia/)
 - **Natureza do Projeto:** Iniciativa acadêmica de extensão e educação em saúde da mulher.
+- **Site Oficial:** [vivaenfginecologia.vercel.app](https://vivaenfginecologia.vercel.app/)
+
+---
+
+## 📄 Licença
+
+O código-fonte deste projeto está licenciado sob a [Licença MIT](./LICENSE). As fotografias da equipe, logotipo e identidade visual pertencem ao projeto acadêmico **Vivaenf Ginecologia**.
